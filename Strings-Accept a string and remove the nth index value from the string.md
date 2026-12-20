@@ -15,8 +15,32 @@ To write a Python program that accepts a string and removes the character at a s
 8. Print the final result.
 
 ## 💻 Program
-Add Code Here
+```
+def remove(text, n):
+    a = ""
+    for i in range(len(text)):
+        if i != n:
+            a += text[i]
+    return a
+
+
+string = input("Enter a string: ")
+n = int(input("Enter the index to remove: "))
+
+result = remove(string, n)
+print("Updated string:", result)
+```
+
 
 ## Output
+```
+Enter a string: python
+Enter the index to remove: 2
+Updated string: pyhon
+```
+
 
 ## Result
+
+The program removes the character at index `2` (`'t'`) from the string `"python"` using `remove()` and outputs `"pyhon"`.
+
